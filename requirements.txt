@@ -1,0 +1,15 @@
+# Окружение проекта (проверено на Python 3.12).
+# numpy < 2.4 — требование numba, на которой работает профилирование.
+numpy<2.4
+pandas>=2.2
+scikit-learn>=1.5
+matplotlib>=3.8
+seaborn>=0.13
+fg-data-profiling>=4.20
+phik>=0.12
+streamlit>=1.49
+jupyter
+ipykernel>=6.29
+joblib>=1.4
+# setuptools 82+ удалил pkg_resources, который ещё импортирует профилировщик
+setuptools<82
